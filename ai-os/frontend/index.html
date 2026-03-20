@@ -1,0 +1,48 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI OS</title>
+  <link rel="stylesheet" href="style.css?v=6" />
+</head>
+<body>
+  <div id="app">
+    <nav class="sidebar">
+      <div class="logo">
+        <div class="logo-icon">🧠</div>
+        <div class="logo-text">AI <span>OS</span></div>
+      </div>
+
+      <div class="nav-section">Workspace</div>
+      <button onclick="showTab('chat')" class="nav-btn active" id="nav-chat">
+        <span class="icon">💬</span> Chat
+      </button>
+      <button onclick="showTab('tasks')" class="nav-btn" id="nav-tasks">
+        <span class="icon">⚡</span> Tasks
+      </button>
+      <button onclick="showTab('memory')" class="nav-btn" id="nav-memory">
+        <span class="icon">🗃️</span> Memory
+      </button>
+      <button onclick="showTab('system')" class="nav-btn" id="nav-system">
+        <span class="icon">🖥️</span> System
+      </button>
+
+      <button class="sidebar-cta" onclick="showTab('tasks')">+ New Task</button>
+
+      <div class="sidebar-footer">
+        <div class="status-row"><div class="status-dot"></div> Ollama connected</div>
+        <div class="status-row"><span style="font-size:0.7rem">Model: tinyllama</span></div>
+      </div>
+    </nav>
+
+    <main class="content">
+      <div id="tab-chat" class="tab active"></div>
+      <div id="tab-tasks" class="tab"></div>
+      <div id="tab-memory" class="tab"></div>
+      <div id="tab-system" class="tab"></div>
+    </main>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
